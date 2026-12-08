@@ -10,7 +10,7 @@ window.BABYKIDS_XV = {
   salon: 'Salón Turquesa II',
   indicaciones: 'Subir por los estacionamientos del restaurante Portela.',
   enlaceMapa: 'https://www.google.com/maps/search/?api=1&query=Mall+del+Sol+Guayaquil+Ecuador',
-  fechaLimiteRSVP: '2026-12-15',
+  fechaLimiteRSVP: '2026-12-01',
   vestimenta: 'Formal',
   colorReservado: 'Celeste',
   mensaje: 'Te invito a vivir conmigo una noche de cuento.',
